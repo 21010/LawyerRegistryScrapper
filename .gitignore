@@ -1,0 +1,19 @@
+# Python compilation
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+venv/
+.env
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+
+# Output data
+output/*.csv
+output/*.json
